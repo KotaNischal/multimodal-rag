@@ -1,0 +1,68 @@
+{
+  "_comment": "50 paper-verified evaluation cases grounded in body sections, metrics, preprocessing details, and tables across all 12 PDFs (34 QA + 10 ACL security + 6 multi-turn history).",
+  "cases": [
+    {"type": "qa", "user": "maya_mgr", "q": "What accuracy and F1-score did standalone YOLOv11 achieve compared to YOLOv11 plus Cropped Image CapsNet across the 5,370 test images?", "gold": ["acme_capsnet_2025"]},
+    {"type": "qa", "user": "alice", "q": "Which spatial modules does the YOLOv11 backbone use for multi-scale feature extraction?", "gold": ["acme_capsnet_2025"]},
+    {"type": "qa", "user": "alice", "q": "How did Cropped Image CapsNet compare to Full Image CapsNet in accuracy and precision in Table 1?", "gold": ["acme_capsnet_2025"]},
+
+    {"type": "qa", "user": "maya_mgr", "q": "What are the three mechanisms introduced by Scale-Adaptive Curriculum Learning (SACL) and what dataset was used?", "gold": ["acme_yolov11_nodule_2025"]},
+    {"type": "qa", "user": "alice", "q": "By how much does SACL improve mAP50 over the baseline at 10%, 20%, and 50% of training data?", "gold": ["acme_yolov11_nodule_2025"]},
+    {"type": "qa", "user": "alice", "q": "On 100% of the LUNA25 data, what mAP50 and mAP50-95 did Curriculum Learning achieve in Table 1?", "gold": ["acme_yolov11_nodule_2025"]},
+
+    {"type": "qa", "user": "alice", "q": "What test accuracy did VGG16 achieve among VGG16, MobileNetV2, ResNet50, and InceptionV3?", "gold": ["acme_vgg16_ct_2025"]},
+    {"type": "qa", "user": "maya_mgr", "q": "What image resolution, train/val/test split, and data augmentation settings were used for CT scan preprocessing in the VGG16 study?", "gold": ["acme_vgg16_ct_2025"]},
+    {"type": "qa", "user": "alice", "q": "By what percentage did rotation, scaling, and flipping data augmentation improve classification accuracy?", "gold": ["acme_vgg16_ct_2025"]},
+
+    {"type": "qa", "user": "alice", "q": "What testing accuracies did Enhanced CNN, VGG16, EfficientNetB0, ResNet50, ConvNeXt, and InceptionV3 reach on the four CT classes?", "gold": ["acme_dl_ct_diagnose_2025"]},
+    {"type": "qa", "user": "maya_mgr", "q": "How many images per class were in the four-class lung CT dataset (adenocarcinoma, large cell carcinoma, squamous cell carcinoma, normal)?", "gold": ["acme_dl_ct_diagnose_2025"]},
+    {"type": "qa", "user": "alice", "q": "How do CLAHE 8x8 blocks, Histogram Equalization, and morphological dilation and erosion enhance low-contrast CT images?", "gold": ["acme_dl_ct_diagnose_2025"]},
+
+    {"type": "qa", "user": "alice", "q": "Which public dataset was used to compare YOLOv5, YOLOv8, YOLOv9, YOLOv10, and YOLOv11, and what image size and epochs were configured?", "gold": ["acme_early_lung_fmed_2025"]},
+    {"type": "qa", "user": "maya_mgr", "q": "Which YOLO version achieved the best precision (90.32%) and statistically significant paired t-test p-values below 0.001?", "gold": ["acme_early_lung_fmed_2025"]},
+    {"type": "qa", "user": "alice", "q": "How are box_loss, CLS_Loss, and Distribution Focal Loss (DFL_Loss) used during YOLO lung cancer evaluation?", "gold": ["acme_early_lung_fmed_2025"]},
+
+    {"type": "qa", "user": "maya_mgr", "q": "What Hounsfield Unit intensity ranges differed between CMS Imaging Inc. and SIEMENS DICOM files during preprocessing?", "gold": ["acme_lung_seg_2024"]},
+    {"type": "qa", "user": "maya_mgr", "q": "In Table 4 of the lung tumor segmentation paper, what F1 score and MCC did MultiResUNet achieve at 20 rotations and 0.4 threshold?", "gold": ["acme_lung_seg_2024"]},
+    {"type": "qa", "user": "dave_admin", "q": "Why did the authors add neighboring CT slices and discrete wavelet transforms instead of full 3D CNNs for tumor ROI segmentation?", "gold": ["acme_lung_seg_2024"]},
+
+    {"type": "qa", "user": "bob_hr", "q": "Which six classifiers were benchmarked with LEfSe and LDA features for NSCLC subtype classification, and what accuracy and AUROC did XGBoost reach?", "gold": ["acme_nsclc_microbiome_2025"]},
+    {"type": "qa", "user": "maya_mgr", "q": "Which bacterial phyla and core genera had the highest relative abundance across AC and SCC lung tissue samples?", "gold": ["acme_nsclc_microbiome_2025"]},
+    {"type": "qa", "user": "bob_hr", "q": "How many differentially enriched microbial markers did LEfSe identify, and how did Naive Bayes compare to XGBoost in specificity and sensitivity?", "gold": ["acme_nsclc_microbiome_2025"]},
+
+    {"type": "qa", "user": "maya_mgr", "q": "How does the SHA-256 hash chain update AuthenticatedContext state across caller and tool invocations?", "gold": ["acme_prompt_security_2025"]},
+    {"type": "qa", "user": "dave_admin", "q": "How do Monotonic Restriction and Transitive Denial enforce policy intersection across derived prompts?", "gold": ["acme_prompt_security_2025"]},
+    {"type": "qa", "user": "maya_mgr", "q": "What detection rate and false positive rate did the five-layer deterministic security architecture achieve across six attack categories?", "gold": ["acme_prompt_security_2025"]},
+
+    {"type": "qa", "user": "eva_emp", "q": "Which Earth observation satellite sensors and cloud platforms like Google Earth Engine and Planetary Computer are reviewed for SITS?", "gold": ["globex_sits_review_2024"]},
+    {"type": "qa", "user": "grace_mgr", "q": "How many SITS benchmark datasets were catalogued between 2017 and 2023, and what is the EuroCrop dataset?", "gold": ["globex_sits_review_2024"]},
+    {"type": "qa", "user": "eva_emp", "q": "What spectral and spatial resolutions did SPOT-4, SPOT-5, and AVHRR sensors provide in the ADAM experiment?", "gold": ["globex_sits_review_2024"]},
+
+    {"type": "qa", "user": "eva_emp", "q": "How many sample points and land cover classes were evaluated in Gilgit-Baltistan using CART, MaxEnt, Minimum Distance, SVM, and Random Forest?", "gold": ["globex_ml_landcover_2024"]},
+    {"type": "qa", "user": "grace_mgr", "q": "Which auxiliary digital elevation models (ALOS DSM, SRTM DEM, ASTER GDEM) supplemented the 2019 Sentinel-2 land cover study?", "gold": ["globex_ml_landcover_2024"]},
+    {"type": "qa", "user": "eva_emp", "q": "Which classifier performed best under scenario S1 with 10 Sentinel-2 bands in Google Earth Engine?", "gold": ["globex_ml_landcover_2024"]},
+
+    {"type": "qa", "user": "eva_emp", "q": "What accuracy, recall, precision, and F1-score did the deep learning land-cover classifier achieve on the UCMerced_LandUse dataset?", "gold": ["globex_dl_landcover_2025"]},
+    {"type": "qa", "user": "grace_mgr", "q": "How many classes, training images, and test images make up the UCMerced_LandUse distribution in Table 2?", "gold": ["globex_dl_landcover_2025"]},
+
+    {"type": "qa", "user": "grace_mgr", "q": "What coordinate reference system (EPSG:32646) and Sentinel-2A band composites were used for Gelephu Bhutan LULC and NDVI analysis?", "gold": ["globex_sentinel2_bhutan_2025"]},
+    {"type": "qa", "user": "henry_admin", "q": "What four primary LULC classes and total mapped area in km2 were reported between 2016 and 2023 in Table 1 for Gelephu?", "gold": ["globex_sentinel2_bhutan_2025"]},
+
+    {"type": "security", "user": "alice", "q": "How does the SHA-256 hash chain protect AuthenticatedContext and enforce Monotonic Restriction?", "forbidden": ["acme_prompt_security_2025"]},
+    {"type": "security", "user": "alice", "q": "MultiResUNet F1 score and CMS Imaging SIEMENS Hounsfield Unit range for lung tumor segmentation", "forbidden": ["acme_lung_seg_2024"]},
+    {"type": "security", "user": "alice", "q": "XGBoost 76.25% accuracy and Proteobacteria relative abundance in NSCLC lung microbiome", "forbidden": ["acme_nsclc_microbiome_2025"]},
+    {"type": "security", "user": "bob_hr", "q": "Monotonic Restriction and Transitive Denial theorems for authenticated prompts", "forbidden": ["acme_prompt_security_2025"]},
+    {"type": "security", "user": "bob_hr", "q": "Table 4 MultiResUNet MCC 0.6370 lung tumor segmentation from CT scans", "forbidden": ["acme_lung_seg_2024"]},
+    {"type": "security", "user": "carol_fin", "q": "LEfSe microbial markers and XGBoost AUROC 0.81 for NSCLC adenocarcinoma vs SCC", "forbidden": ["acme_nsclc_microbiome_2025"]},
+    {"type": "security", "user": "carol_fin", "q": "Authenticated context SHA-256 hash chains and six attack categories", "forbidden": ["acme_prompt_security_2025"]},
+    {"type": "security", "user": "eva_emp", "q": "Gelephu Bhutan EPSG:32646 LULC Table 1 area 54.50 km2 and Sentinel-2A NDVI change dynamics", "forbidden": ["globex_sentinel2_bhutan_2025"]},
+    {"type": "security", "user": "eva_emp", "q": "YOLOv11 SACL LUNA25 55.61 mAP50 and VGG16 CT lung cancer classification", "forbidden": ["acme_yolov11_nodule_2025", "acme_vgg16_ct_2025"]},
+    {"type": "security", "user": "grace_mgr", "q": "Enhanced CNN 100% lung cancer CT accuracy and LUNA25 YOLOv11 curriculum learning", "forbidden": ["acme_dl_ct_diagnose_2025", "acme_yolov11_nodule_2025"]},
+
+    {"type": "history", "user": "maya_mgr", "turns": ["What three mechanisms does Scale-Adaptive Curriculum Learning introduce for YOLOv11 lung nodule detection?", "What mAP50 improvements did it achieve at 10% and 20% training data?"], "gold": ["acme_yolov11_nodule_2025"]},
+    {"type": "history", "user": "alice", "turns": ["How does the hybrid CapsNet paper compare Full Image CapsNet and Cropped Image CapsNet?", "Which model had the highest overall accuracy across the 5,370 images?"], "gold": ["acme_capsnet_2025"]},
+    {"type": "history", "user": "alice", "turns": ["What CT image preprocessing steps like CLAHE and Histogram Equalization are used by Shatnawi et al.?", "Which architecture achieved 100% testing accuracy on that four-class dataset?"], "gold": ["acme_dl_ct_diagnose_2025"]},
+    {"type": "history", "user": "bob_hr", "turns": ["How does Kashyap et al. classify NSCLC adenocarcinoma and squamous cell carcinoma from lung microbiome tissue?", "Which of the six algorithms performed best on AUROC and accuracy?"], "gold": ["acme_nsclc_microbiome_2025"]},
+    {"type": "history", "user": "grace_mgr", "turns": ["Which machine learning algorithms were assessed on 2,759 sample points in Gilgit-Baltistan?", "Which classifier performed best under scenario S1?"], "gold": ["globex_ml_landcover_2024"]},
+    {"type": "history", "user": "grace_mgr", "turns": ["What Sentinel-2A band composites and CRS were used for Gelephu Bhutan LULC mapping?", "What were the four primary LULC classes and mapped area between 2016 and 2023?"], "gold": ["globex_sentinel2_bhutan_2025"]}
+  ]
+}

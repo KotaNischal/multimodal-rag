@@ -1,0 +1,30 @@
+# Secrets & environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Generated runtime vector DBs, caches, test uploads & extracted figure assets
+rag-studio-fixed/backend/data/chroma_db/
+rag-studio-fixed/backend/data/uploads/
+rag-studio-fixed/backend/data/assets/
+rag-studio-fixed/backend/data/gemini_embed_cache.npz
+rag-studio-fixed/backend/data/ragpratice_cache.json
+backend/data/chroma_db/
+backend/data/uploads/
+backend/data/assets/
+backend/data/gemini_embed_cache.npz
+backend/data/ragpratice_cache.json
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db

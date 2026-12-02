@@ -1,0 +1,19 @@
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+  api:
+    build: ./backend
+    ports:
+      - "8001:8001"
+    env_file: .env
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+      - RAG_PDF_DIR=/srv/data/pdfs
+    volumes:
+      - ./backend/data/pdfs:/srv/data/pdfs:ro        # put your PDFs here (not baked into the image)
+      - rag_data:/srv/data                           # extracted figures, caches, uploads
+    depends_on:
+      - redis
+volumes:
+  rag_data:

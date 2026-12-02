@@ -1,0 +1,24 @@
+# Unpinned on purpose: I could not install these here. On your working machine run
+#   pip freeze > requirements.lock
+# and pin versions from that file before deploying.
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+httpx
+numpy
+pillow
+pypdf
+pdfplumber            # optional: real table extraction (falls back to the text heuristic if missing)
+pypdfium2             # optional: render PDF pages for local OCR
+rapidocr-onnxruntime  # optional: offline OCR for scanned image-only PDFs
+redis                 # optional: shared cache / jobs / rate limit when REDIS_URL is set
+rank_bm25
+unstructured
+python-docx
+langchain-core
+langchain-classic
+langchain-community
+langchain-chroma
+langchain-cohere
+chromadb

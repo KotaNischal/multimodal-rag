@@ -1,0 +1,13 @@
+{
+  "_comment": "Domain words used for spell-correction and query expansion. Previously hard-coded in generation.py for the 12 sample PDFs. Replace/extend for your own corpus, or switch to LLM query rewriting.",
+  "synonyms": {
+    "lung": ["pulmonary", "nodule", "ct"],
+    "cancer": ["carcinoma", "nsclc", "tumor"],
+    "yolo": ["yolov11", "detection", "curriculum"],
+    "security": ["prompt", "deterministic", "guardrail"],
+    "satellite": ["sentinel", "remote sensing", "sits"],
+    "land": ["lulc", "ndvi", "cover"],
+    "segmentation": ["mask", "region", "boundary"]
+  },
+  "vocab": ["accuracy", "algorithm", "algorithms", "architecture", "bhutan", "cancer", "capsnet", "classification", "context", "curriculum", "deep", "defense", "detection", "deterministic", "diagnose", "dynamics", "gelephu", "guardrail", "high", "imagery", "layer", "learning", "lulc", "lung", "macaw", "machine", "microbiome", "mountainous", "multi", "ndvi", "nodule", "nsclc", "precision", "prompt", "prompts", "protecting", "remote", "resected", "resolution", "satellite", "scale", "scan", "security", "segmentation", "sensing", "sentinel", "sits", "subtype", "subtypes", "table", "time", "tissue", "vgg16", "yolov11", "cnn", "fmed"]
+}
